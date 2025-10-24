@@ -1,0 +1,41 @@
+{
+  "name": "appointment-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "lint": "eslint .",
+    "test": "jest --runInBand",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.12.1",
+    "@prisma/client": "^5.19.1",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "hono": "^4.6.7",
+    "ioredis": "^5.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "undici": "^6.19.7",
+    "uuid": "^9.0.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^22.7.8",
+    "@types/uuid": "^10.0.0",
+    "eslint": "^9.12.0",
+    "jest": "^29.7.0",
+    "prisma": "^5.19.1",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
